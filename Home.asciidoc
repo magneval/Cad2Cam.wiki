@@ -1,3 +1,4 @@
 Welcome to the Cad2Cam wiki!
 
 The system should be able to work online or offline
+Extensive number crunching functions should be externalyse outside the main thread, either to other threads with web workers or to a could server when online
